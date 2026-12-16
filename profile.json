@@ -216,8 +216,18 @@
   ],
   "information": [
     {
+      "type": "Live",
+      "subtype": "Event",
+      "date": "2026-12-16",
+      "title_ja": "「魔法の姉妹ルルットリリィ」ファイナル・ステージ最速上映会　出演決定",
+      "title_ko": "",
+      "body_ja": "「魔法の姉妹ルルットリリィ」ファイナル・ステージ最速上映会\n開催日： 2026年12月20日（日）\n・12:30の回（上映後舞台挨拶　＊ライブビューイング実施あり）\n・15:10の回（上映後舞台挨拶）\n本会場：イオンシネマ板橋（東京都）\n(https://www.aeoncinema.com/cinema/itabashi/)\nライブビューイング会場：全国のイオンシネマ12館\n登壇者：\n橘 めい（野々山 風／こんぺとリリィ役）\n小鹿なお（野々山 流／ましゅールル役）\n道解慎太郎（監督・キャラクター原案）＊15:10の回のみ\nMC 和泉風花（神立塔子役）\n▽「魔法の姉妹ルルットリリィ」ファイナル・ステージ最速上映会 オフィシャルサイト",
+      "body_ko": "",
+      "url": "https://www.aeoncinema.com/cinema/itabashi/"
+    },
+    {
       "type": "Other",
-      "subtype": "Live",
+      "subtype": "",
       "date": "2026-12-14",
       "title_ja": "アプリゲーム「魔法少女まどか☆マギカ Magia Exedra」　出演決定",
       "title_ko": "",
@@ -335,5 +345,5 @@
     }
   ],
   "event_source_url": "https://www.eventernote.com/actors/%E6%A9%98%E3%82%81%E3%81%84/78099/events",
-  "auto_updated_at": "2026-12-15T19:54:04.262194+00:00"
+  "auto_updated_at": "2026-12-16T11:59:08.019759+00:00"
 }
