@@ -216,6 +216,16 @@
   ],
   "information": [
     {
+      "type": "Other",
+      "subtype": "PRESENT",
+      "date": "2027-01-01",
+      "title_ja": "【Amuse+】「アーティストからの年賀状2027 直筆年賀状を抽選で各1名様にプレゼント！」更新",
+      "title_ko": "",
+      "body_ja": "詳細ページへ",
+      "body_ko": "",
+      "url": "https://www.amuse.co.jp/artist/A9019/"
+    },
+    {
       "type": "Live",
       "subtype": "Event",
       "date": "2026-12-16",
@@ -335,5 +345,5 @@
     }
   ],
   "event_source_url": "https://www.eventernote.com/actors/%E6%A9%98%E3%82%81%E3%81%84/78099/events",
-  "auto_updated_at": "2026-12-31T07:28:58.221040+00:00"
+  "auto_updated_at": "2027-01-01T07:43:20.983046+00:00"
 }
